@@ -8,7 +8,7 @@ https://github.com/Wiki100/lingdu-releases/releases/latest/download/lingdu-windo
 
 ## 当前版本
 
-- v0.5.5（最低可升级版本 0.3.0）
-- 更新内容：参考图直送、可编辑的 AI 提示词与 Muse 任务诊断
+- v0.5.6（最低可升级版本 0.3.0）
+- 更新内容：在线更新下载时限延长至 120 秒，下载超时时提示检查网络并重试
 
 更新包为签名文件（`.lingdu-update`），软件安装前会验签；请勿修改文件内容。
